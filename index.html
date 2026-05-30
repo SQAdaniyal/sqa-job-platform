@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume & Remote QA Jobs Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Resume & Remote QA Jobs Platform</h1>
+  <section id="upload">
+    <h2>Upload Resume</h2>
+    <input type="file" id="resumeInput" />
+    <p>
+      Use open&#x2011;source tools like
+      <a href="https://rxresu.me" target="_blank">Reactive Resume</a> or
+      <a href="https://open-resume.com" target="_blank">OpenResume</a> to
+      optimize your resume for applicant&#x2011;tracking systems.
+    </p>
+  </section>
+  <section id="jobs">
+    <h2>Find Remote QA Jobs</h2>
+    <p>
+      Click the button below to fetch recent Quality Assurance jobs from
+      RemoteJobs.org. Jobs mentioning Israel in their location will be
+      filtered out.
+    </p>
+    <button id="searchButton">Search Jobs</button>
+    <ul id="jobList"></ul>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
